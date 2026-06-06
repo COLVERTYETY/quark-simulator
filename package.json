@@ -1,0 +1,23 @@
+{
+  "name": "quark-soup",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Quark-Soup Particle System — a 2D GPU-accelerated WebGPU particle simulation where composite structure emerges from physics.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "optimize": "node --import tsx --import ./scripts/register-wgsl.mjs scripts/optimize.ts"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.40",
+    "tsx": "^4.22.4",
+    "typescript": "^5.4.0",
+    "vite": "^5.2.0",
+    "webgpu": "^0.4.0"
+  },
+  "dependencies": {
+    "lil-gui": "^0.19.2"
+  }
+}

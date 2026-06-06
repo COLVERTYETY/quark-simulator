@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.wgsl-check/
+*.log
+.DS_Store

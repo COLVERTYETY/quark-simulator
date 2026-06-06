@@ -1,0 +1,36 @@
+{
+  "params": {
+    "kE": 3,
+    "kColor": 120,
+    "rColor": 7,
+    "kPauli": 0,
+    "rPauli": 1.6,
+    "eps": 0.7625,
+    "kYuk": 18,
+    "r0": 3,
+    "emitProb": 3.5,
+    "energyGap": 1,
+    "rCapture": 0.4,
+    "cSim": 70,
+    "restitution": 0.85,
+    "maxSpeed": 45,
+    "baseDt": 0.012
+  },
+  "classifier": {
+    "bondQuark": 2.6,
+    "atomRadius": 12,
+    "colorEps": 0.45,
+    "stableTime": 0.75
+  },
+  "scores": {
+    "physics": 0.8299275627188742,
+    "labeling": 0.7916666666666666
+  },
+  "config": {
+    "budget": 12,
+    "seeds": 4,
+    "searchSeeds": 2,
+    "jitterScale": 1
+  },
+  "createdAt": "2026-06-04T22:41:35.093Z"
+}
